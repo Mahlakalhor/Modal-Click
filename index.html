@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modal</title>
+    <link rel="stylesheet" href="./output.css" >
+</head>
+<body class="h-screen bg-[#0f172a] flex justify-center p-4">
+    <main class="h-full">
+        <button id="show-btn" class="text-[20px] border-2 border-[#0ea5ea] text-white rounded-[50px] cursor-pointer w-48 h-16 hover:bg-[linear-gradient(90deg,#0ea5ea,#0bd1d1_51%,#0ea5ea)] ">Show modal</button>
+        <div id="modal">
+            <section class="relative bg-[#131c31] border-2 border-[#222f43] rounded-2xl p-[64px] flex flex-col gap-5">
+                <span class="text-[#b9e0f2] text-2xl " >Modal title</span>
+                <button id="close-btn" class="text-[#b9e0f2] absolute top-3 right-[20px] text-5xl cursor-pointer" >×</button>
+                <p class="text-[#b9e0f2] text-[18px]" >Woo-hoo, you're reading this text in a modal!</p>
+            </section>
+        </div>
+    </main>
+    <script src="./script.js"></script>
+</body>
+</html>
